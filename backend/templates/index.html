@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rectangle Demo</title>
+    <style>
+        .rectangle {
+            display: inline-block;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>My Rectangles</h1>
+    <!-- 'Add' Button -->
+    <a href="/add"><button>Add Rectangle</button></a>
+    
+    <div>
+        {% for r in rectangles %}
+            <div class="rectangle" 
+                 style="width:{{ r.width }}px; height:{{ r.height }}px; background-color:{{ r.color }};">
+            </div>
+        {% endfor %}
+    </div>
+</body>
+</html>
